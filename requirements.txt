@@ -1,3 +1,7 @@
 torch
 torchvision
 wandb
+fastapi
+uvicorn
+pillow
+python-multipart
