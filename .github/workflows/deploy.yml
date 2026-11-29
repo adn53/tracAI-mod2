@@ -26,7 +26,7 @@ jobs:
           pip install pytest httpx
 
       - name: Run tests
-        run: pytest
+        run: python -m pytest
 
       - name: Log in to GitHub Container Registry
         uses: docker/login-action@v3
